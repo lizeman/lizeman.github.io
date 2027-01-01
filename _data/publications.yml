@@ -89,7 +89,7 @@
   year: '2026'
   url: https://arxiv.org/abs/2607.15271
   arxiv: '2607.15271'
-  citations: 1
+  citations: 2
 - title: 'PiKE: Adaptive Data Mixing for Large-Scale Multi-Task Learning Under Low Gradient Conflicts'
   authors:
   - name: Zeman Li
@@ -142,7 +142,7 @@
   year: '2026'
   url: https://arxiv.org/abs/2511.07343
   arxiv: '2511.07343'
-  citations: 12
+  citations: 13
 - title: 'Toaster: Nonlinear Memory from Cascaded Linear Memories and Target Propagation'
   authors:
   - name: Zeman Li
@@ -227,7 +227,7 @@
   year: '2025'
   url: https://arxiv.org/abs/2505.23735
   arxiv: '2505.23735'
-  citations: 90
+  citations: 91
 - title: Synthetic Text Generation for Training Large Language Models via Gradient Matching
   authors:
   - name: Dang Nguyen
@@ -271,4 +271,4 @@
   year: '2024'
   url: https://arxiv.org/abs/2306.15056
   arxiv: '2306.15056'
-  citations: 11
+  citations: 12
